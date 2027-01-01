@@ -1,26 +1,5 @@
 [
   {
-    "id": "mtm-audio",
-    "title": "MTM Audio San Juan 2026",
-    "dateLabel": "Sábado 23 de mayo 2026",
-    "location": "Parque de Chimbas",
-    "summary": "Competencias y promociones del MTM Audio: presentá tu máquina en las distintas categorías y disputá cada premiación.",
-    "status": "Evento destacado",
-    "imageUrl": "assets/images/expoFanaFestFlyer.jpeg",
-    "isFlyer": true,
-    "details": [
-      "Limbo: General, Neumática y Vale todo",
-      "Club con más Autos",
-      "Original Destacado",
-      "Tuning Destacado",
-      "Restaurado Destacado",
-      "Motor Destacado",
-      "Audio Destacado",
-      "Auto más Raro"
-    ],
-    "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3401.5563275541017!2d-68.5291194243889!3d-31.50887687421922!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x968141df658938db%3A0xd8b42959a06d6bf!2sParque%20De%20Chimbas!5e0!3m2!1ses-419!2sar!4v1777010386655!5m2!1ses-419!2sar"
-  },
-  {
     "id": "juntada-mensual",
     "title": "Juntada Mensual",
     "dateLabel": "Fecha a confirmar",
